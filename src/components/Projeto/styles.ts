@@ -7,8 +7,10 @@ export const Card = styled.div`
 export const LinkBotao = styled.a`
   color: #fff;
   font-size: 14px;
-  background-color: #44768bf;
+  background-color: #4476BF;
   text-decoration: none;
   padding: 8px;
-`
-;
+  display: inline-block;
+  margin-top: 24px;
+`;
+

@@ -10,6 +10,7 @@ const EstiloGlobal = createGlobalStyle`
 
   body {
       padding-top: 80px;
+      padding-bottom: 80px;
   }
 `
 export default EstiloGlobal
@@ -28,14 +29,6 @@ export const Container = styled.div`
     display: block; // exibe o container como bloco para telas menores
   }
 
-  img {
-    max-width: 100px; // define a largura máxima da imagem
-
-  @media (max-width: 768px) {
-    max-width: 100%; // define a largura máxima da imagem para telas menores (meus ajustes)
-    width: 100%; // define a largura da imagem para telas menores (meus ajustes)
-    }
-  }
 `
 
 
