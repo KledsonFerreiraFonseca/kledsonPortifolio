@@ -11,6 +11,10 @@ const EstiloGlobal = createGlobalStyle`
   body {
       padding-top: 80px;
       padding-bottom: 80px;
+
+    @media (max-width: 768px) {
+      padding-top: 16px;
+    }
   }
 `
 export default EstiloGlobal
@@ -25,9 +29,16 @@ export const Container = styled.div`
   column-gap: 56px; // define o espaçamento entre as colunas
 
   @media (max-width: 768px) {
-    max-width: 80%; // define a largura máxima do container para telas menores
-    display: block; // exibe o container como bloco para telas menores
+    max-width: 80%;
+    display: block;
   }
+
+
+
+
+
+
+
 
 `
 
